@@ -157,6 +157,7 @@
           <nav>
             <ul class="topbar-nav">
               <li><a class="nav-item-link scrollto" href="#work">Work</a></li>
+              <li><a class="nav-item-link scrollto" href="#stack">Stack</a></li>
               <li>
                 <a class="nav-item-link scrollto" href="#talks">
                   <span class="d-inline d-sm-none">Talks</span>
@@ -183,7 +184,10 @@
           </p>
 
           <p class="personal-bio">
-            I engineer secure, scalable, and high-performance financial and enterprise mobile applications across iOS, Android, and Flutter. With 3+ years of hands-on experience across native iOS, native Android, and Flutter development, I specialize in modular client architectures (micro-frontends and embedded packages), high-throughput reactive streaming, and critical memory optimization.
+            Mobile Software Engineer with 3+ years of experience building financial, trading, and
+            enterprise apps across native iOS, native Android, and Flutter. Specialized in modular
+            client architectures (micro-frontends and embedded packages), offline-first persistence,
+            high-throughput reactive streaming, memory optimization, and AI-assisted engineering workflows.
           </p>
 
           <div class="personal-links">
@@ -236,17 +240,19 @@
             <!-- Minimal Category Filter with Project Counts -->
             <nav class="masonry-filter quiet-filter">
               <a href="#" class="active" data-filter="*">
-                All <span class="filter-count">11</span>
+                All <span class="filter-count">8</span>
               </a>
               <a href="#" data-filter=".ios">
-                iOS <span class="filter-count">8</span>
+                iOS <span class="filter-count">7</span>
               </a>
               <a href="#" data-filter=".android">
-                Android <span class="filter-count">7</span>
+                Android <span class="filter-count">6</span>
               </a>
+              <!-- Archived Web Filter
               <a href="#" data-filter=".web">
                 Web <span class="filter-count">3</span>
               </a>
+              -->
             </nav>
           </div>
 
@@ -332,9 +338,10 @@
                   </div>
                   <h3 class="work-title">E-Petty Cash</h3>
                   <p class="work-desc">
-                    Internal enterprise mobile app developed for PT Tekno Infrastruktur Sukses
-                    (Android &amp; iOS) to streamline operational fund requests across 12 distinct
-                    reimbursement modules with digital receipt &amp; odometer photo verification.
+                    Built for field operations teams submitting expenses in low-connectivity areas.
+                    Engineered 10+ offline-first Drift SQLite workflows and wallet transfers while
+                    refactoring legacy 1,600-line modules into Clean Repositories—eliminating
+                    orphaned media leaks across 14 modules and removing legacy storage dependencies.
                   </p>
                   <div class="work-footer-action-row">
                     <div class="work-company-tag">
@@ -378,9 +385,10 @@
                   </div>
                   <h3 class="work-title">EzTrack Indonesia</h3>
                   <p class="work-desc">
-                    Attendance and field personnel management app featuring real-time location
-                    tracking, team communication, and virtual zone setup with geo-fencing for
-                    automated field data analysis.
+                    Built for multi-branch field teams needing geo-verified attendance and workday
+                    reminders. Engineered geolocated check-ins, staff-location assignment, offline
+                    Drift SQLite sync, and FCM timezone scheduling—preventing cross-account data
+                    leaks via transactional logout wipes, backed by repository unit tests.
                   </p>
                   <div class="work-footer-action-row">
                     <div class="work-company-tag">
@@ -429,9 +437,10 @@
                   </div>
                   <h3 class="work-title">Mony</h3>
                   <p class="work-desc">
-                    Freelance Android and iOS mobile application developed for PT Anadana
-                    Kode Nontunai, engineered to enhance convenience and reliability in executing
-                    non-cash transactions.
+                    Built across consumer and merchant apps to streamline secure cashless payouts and
+                    KYC onboarding. Engineered asymmetric RSA payload encryption, custom-clipped KYC
+                    camera capture with cropping, live &amp; ML Kit QR scanning, and SQLite bank
+                    caching—eliminating background camera leaks and stale reinstall token bugs.
                   </p>
                   <div class="work-footer-action-row">
                     <div class="work-company-tag">
@@ -450,7 +459,60 @@
               </div>
             </div>
 
-            <!-- MARK: TZUCHI -->
+            <!-- MARK: LIBRA -->
+            <div class="col-sm-6 col-lg-4 p-3 masonry-item ios android">
+              <div class="work-card">
+                <div class="work-image-container">
+                  <a
+                    href="assets/images/portfolio/libra.png"
+                    data-featherlight="image"
+                    class="work-image-zoom-link"
+                    title="Click to view full preview"
+                  >
+                    <img
+                      class="work-image"
+                      src="assets/images/portfolio/libra.png"
+                      alt="LIBRA Assistant for All Mobile App"
+                      loading="lazy"
+                    />
+                    <span class="zoom-badge-hint">
+                      <i class="fas fa-search-plus"></i> Zoom
+                    </span>
+                  </a>
+                </div>
+                <div class="work-content">
+                  <div class="work-header-row">
+                    <div class="work-tags">
+                      <span class="work-tag">iOS</span>
+                      <span class="work-tag">Android</span>
+                    </div>
+                  </div>
+                  <h3 class="work-title">LIBRA</h3>
+                  <p class="work-desc">
+                    Built foundational modules for a React Native (Expo) AI assistant and translation
+                    app. Engineered the CBOR-decoded Axios client, Zustand &amp; encrypted MMKV
+                    persistence, Translator UI, and Jest API smoke tests—eliminating expired-session
+                    race conditions via a single-flight re-login queue that replays concurrent requests.
+                  </p>
+                  <div class="work-footer-action-row">
+                    <div class="work-company-tag">
+                      <span>ASIX</span>
+                    </div>
+                    <a
+                      href="https://play.google.com/store/apps/details?id=id.asix.Libra"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="work-action-btn"
+                    >
+                      Play Store <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- MARK: TZUCHI (Archived) -->
+            <!--
             <div class="col-sm-6 col-lg-4 p-3 masonry-item ios android">
               <div class="work-card">
                 <div class="work-image-container">
@@ -495,6 +557,7 @@
                 </div>
               </div>
             </div>
+            -->
 
             <!-- MARK: GUDANG IDN -->
             <div class="col-sm-6 col-lg-4 p-3 masonry-item web android">
@@ -571,8 +634,10 @@
                   </div>
                   <h3 class="work-title">SureBack</h3>
                   <p class="work-desc">
-                    iOS app built during Apple Developer Academy to track Instagram story promotions
-                    for culinary merchants, featuring automatic and fair reward distribution post-verification.
+                    Built for merchants verifying Instagram promo rewards and QR redemptions without
+                    manual tracking. Engineered dual-role workflows in programmatic UIKit with RxSwift
+                    ViewModels, native iOS Keychain auth, generic networking, and Core Animation QR
+                    overlays—eliminating 400+ lines of duplicated code via shared controllers.
                   </p>
                   <div class="work-footer-action-row">
                     <div class="work-company-tag">
@@ -621,8 +686,11 @@
                   </div>
                   <h3 class="work-title">LexPlay</h3>
                   <p class="work-desc">
-                    Inclusive multi-sensory application for pre-school children with dyslexia,
-                    reinforcing alphabet learning using synchronized visual, tactile, and auditory feedback loops.
+                    Built to help pre-schoolers with dyslexia practice alphabets beyond static
+                    text-heavy tools. Engineered a 100% first-party SwiftUI &amp; watchOS app
+                    with AVFoundation photo flashcards, Core Data persistence, and OpenDyslexic
+                    typography—delivering adaptive cross-screen layouts while eliminating camera
+                    capture drops and watchOS onboarding state bugs.
                   </p>
                   <div class="work-footer-action-row">
                     <div class="work-company-tag">
@@ -641,7 +709,8 @@
               </div>
             </div>
 
-            <!-- MARK: BY TRIP -->
+            <!-- MARK: BY TRIP (Archived) -->
+            <!--
             <div class="col-sm-6 col-lg-4 p-3 masonry-item ios android">
               <div class="work-card">
                 <div class="work-image-container">
@@ -690,8 +759,10 @@
                 </div>
               </div>
             </div>
+            -->
 
-            <!-- MARK: MY.IDN.ID -->
+            <!-- MARK: MY.IDN.ID (Archived) -->
+            <!--
             <div class="col-sm-6 col-lg-4 p-3 masonry-item web">
               <div class="work-card">
                 <div class="work-image-container">
@@ -739,8 +810,10 @@
                 </div>
               </div>
             </div>
+            -->
 
-            <!-- MARK: JADWAL.IDN.ID -->
+            <!-- MARK: JADWAL.IDN.ID (Archived) -->
+            <!--
             <div class="col-sm-6 col-lg-4 p-3 masonry-item web">
               <div class="work-card">
                 <div class="work-image-container">
@@ -788,10 +861,75 @@
                 </div>
               </div>
             </div>
+            -->
           </div>
         </section>
 
-        <!-- 4. Talks, Tutorials & Community Sharing -->
+        <!-- 4. Core Engineering Stack -->
+        <section id="stack" class="stack-section">
+          <div class="section-header-wrap">
+            <div>
+              <h2 class="personal-section-title">Core Stack</h2>
+              <p class="personal-section-subtitle">
+                Production frameworks, architectural patterns, and security tooling I build with.
+              </p>
+            </div>
+          </div>
+
+          <div class="stack-board">
+            <div class="stack-row">
+              <div class="stack-category">Platforms &amp; UI</div>
+              <p class="stack-list">
+                <span class="stack-lead">Swift (SwiftUI, Programmatic UIKit, WatchKit) &bull; Kotlin &bull; Flutter &amp; Dart</span> &bull;
+                React Native &amp; TypeScript (Expo Router) &bull; Objective-C (Notification Extensions) &bull;
+                AVFoundation &bull; Core Animation &bull; Google Maps, Geolocator &amp; ML Kit &bull;
+                GoRouter &bull; Unistyles
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <div class="stack-category">Architecture &amp; State</div>
+              <p class="stack-list">
+                <span class="stack-lead">Clean Architecture &amp; MVVM</span> &bull;
+                Feature Modularization &bull; Protocol-Backed Repositories &bull;
+                RxSwift &bull; Provider &bull; GetX &bull; TanStack React Query &bull; Zustand &bull;
+                SwiftUI State (@StateObject, @FetchRequest) &bull; Freezed &bull; fpdart (Either)
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <div class="stack-category">Networking &amp; Storage</div>
+              <p class="stack-list">
+                <span class="stack-lead">Dio, Alamofire &amp; Axios</span> &bull;
+                Pusher WebSockets &bull; Binary CBOR (cbor &amp; cbor-x) &bull; Single-Flight Session Renewal &bull;
+                JSON &amp; Codable &bull; Core Data (NSPersistentContainer) &bull;
+                Drift &amp; Sqflite (SQLite ORM / Migrations) &bull; Hive CE &bull; MMKV
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <div class="stack-category">Security &amp; Integrity</div>
+              <p class="stack-list">
+                <span class="stack-lead">iOS Keychain &amp; Android Keystore</span> &bull;
+                RSA Asymmetric Payload Encryption &bull; AES Box &amp; MMKV Encryption &bull;
+                Fernet QR Decryption &bull; Root / Jailbreak &amp; Mock-GPS Detection &bull;
+                NTP Clock-Drift Sync &bull; RBAC Bitmask &bull; R8 / ProGuard
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <div class="stack-category">Concurrency, Testing &amp; Observability</div>
+              <p class="stack-list">
+                <span class="stack-lead">Grand Central Dispatch (GCD)</span> &bull;
+                Firebase Analytics, Crashlytics &amp; FCM &bull; Timezone Scheduling &bull;
+                RepaintBoundary &amp; Lifecycle Cleanup &bull; SwiftLint &bull;
+                flutter_test &bull; Mockito &bull; Jest &bull; Drift SchemaVerifier &bull; XCTest
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. Talks, Tutorials & Community Sharing -->
         <section id="talks" class="talks-section">
           <div class="section-header-wrap">
             <div>
@@ -965,7 +1103,7 @@
         <section id="contact" class="personal-contact-section">
           <h2 class="contact-signoff-title">Let's Connect</h2>
           <p class="contact-signoff-desc">
-            I'm always open to discussing mobile engineering roles, cross-platform architecture,
+            I'm always open to discussing mobile engineering roles, mobile architecture,
             or interesting technical challenges across iOS, Android, and Flutter. Feel free to
             reach out directly.
           </p>
